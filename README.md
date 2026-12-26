@@ -1,4 +1,4 @@
-# ShiftPulse — Automated Employee Time Stamp System
+# ShiftPulse  Automated Employee Time Stamp System
 
 A zero-dependency full-stack web application for recording, automating, and auditing employee clock-in/clock-out timestamps using Node.js and built-in SQLite (`node:sqlite`).
 
@@ -9,7 +9,7 @@ cd C:\Users\user\.gemini\antigravity\scratch\shiftpulse-attendance
 node server.js
 ```
 
-Open **http://127.0.0.1:3080** in your browser.
+
 
 ### Demo Credentials
 - **Admin PIN** (for editing employees, timesheets, and automation rules): `1234`
