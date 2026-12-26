@@ -1,0 +1,20 @@
+# Runtime database & generated CSV reports
+data/
+*.db
+*.db-wal
+*.db-shm
+
+# Dependencies & environment files
+node_modules/
+.env
+.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

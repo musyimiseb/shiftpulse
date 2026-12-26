@@ -1,0 +1,14 @@
+{
+  "name": "shiftpulse-attendance",
+  "version": "1.0.0",
+  "description": "Automated Employee Time Stamp & Attendance Web System (zero external dependencies, built-in Node SQLite)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/api.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "private": true
+}
